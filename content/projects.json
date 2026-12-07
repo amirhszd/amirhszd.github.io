@@ -286,7 +286,8 @@
         "title": "SWIR imagery before and after SPLASH correction",
         "caption": "Shortwave infrared (SWIR) data collected by a hyperspectral pushbroom sensor, shown before and after correction using the SPLASH framework.",
         "original": "swir-correction.gif",
-        "kind": "animation"
+        "kind": "animation",
+        "autoplay": true
       },
       {
         "src": "comparison.webp",

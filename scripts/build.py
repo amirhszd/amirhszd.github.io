@@ -149,6 +149,8 @@ def figure(p, f, number):
     elif kind == 'poster':
         visual = f'<img class="poster-figure" src="{src}" alt="Jostar poster" loading="lazy" decoding="async">'
         extra = '<button class="button fullscreen-toggle" type="button" aria-label="Enter full screen">Full screen ↗</button>'
+    elif kind == 'animation' and f.get('autoplay'):
+        visual = f'<img id="animation-{number}" src="{src}" alt="{E(f["title"])}">'
     elif kind == 'animation':
         still = src.replace('.gif', '.webp')
         identifier = f"animation-{number}"
