@@ -282,6 +282,13 @@
         "kind": "image"
       },
       {
+        "src": "swir-correction.gif",
+        "title": "SWIR imagery before and after SPLASH correction",
+        "caption": "Shortwave infrared (SWIR) data collected by a hyperspectral pushbroom sensor, shown before and after correction using the SPLASH framework.",
+        "original": "swir-correction.gif",
+        "kind": "animation"
+      },
+      {
         "src": "comparison.webp",
         "title": "Registration comparisons",
         "caption": "Qualitative VNIR–SWIR overlays compare SPLASH with feature-based and optical-flow methods.",
